@@ -1,0 +1,21 @@
+Region,Product,Category,Quantity,Revenue,Discount,Date
+North,Phone,Electronics,3,1500,0.05,2024-01-10
+South,Laptop,Electronics,2,2400,0.10,2024-01-12
+East,Tablet,Electronics,4,1200,0.00,2024-01-13
+West,Camera,Electronics,1,900,0.15,2024-01-15
+North,Headphones,Accessories,5,500,0.10,2024-01-17
+South,Mouse,Accessories,6,300,0.00,2024-01-18
+East,Keyboard,Accessories,7,700,0.05,2024-01-20
+West,Charger,Accessories,8,400,0.00,2024-01-22
+North,Monitor,Electronics,2,2200,0.05,2024-01-25
+South,Smartwatch,Wearables,3,1800,0.10,2024-01-27
+East,TV,Electronics,1,3500,0.20,2024-01-30
+West,Speaker,Accessories,4,600,0.10,2024-02-01
+North,Phone Case,Accessories,10,250,0.00,2024-02-02
+South,Laptop Bag,Accessories,5,450,0.10,2024-02-04
+East,Router,Electronics,2,800,0.00,2024-02-06
+West,Smartwatch,Wearables,1,600,0.15,2024-02-08
+North,Tablet,Electronics,3,900,0.05,2024-02-10
+South,Camera,Electronics,2,1500,0.00,2024-02-12
+East,Headphones,Accessories,5,550,0.05,2024-02-14
+West,Monitor,Electronics,1,1100,0.10,2024-02-16

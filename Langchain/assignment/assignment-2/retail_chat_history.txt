@@ -1,0 +1,728 @@
+Conversation 1
+User: How do I cancel my order?
+Bot: Your order is out for delivery and will reach you today.
+User: How do I cancel my order?
+Bot: I can assist you here. What do you need help with?
+---
+
+Conversation 2
+User: Can I change my delivery address?
+Bot: You can return products within 10 days of delivery.
+User: When is your next sale?
+Bot: Sure, may I have your order ID?
+---
+
+Conversation 3
+User: Can you recommend a gift for a 10-year-old?
+Bot: You can return products within 10 days of delivery.
+User: Tell me more about RealMe C20.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 4
+User: How can I update my profile information?
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+User: Can you suggest a mobile under ₹15000?
+Bot: Sure, may I have your order ID?
+---
+
+Conversation 5
+User: My order hasn't arrived yet. Can you help?
+Bot: Go to 'My Account' to update your information.
+User: I forgot my account password.
+Bot: Your order is out for delivery and will reach you today.
+---
+
+Conversation 6
+User: Can you suggest a mobile under ₹15000?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 12064.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 7
+User: Do you have any discounts on running shoes?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: Can I change my delivery address?
+Bot: Sure, may I have your order ID?
+---
+
+Conversation 8
+User: How do I track my order?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: I forgot my account password.
+Bot: Sure, may I have your order ID?
+---
+
+Conversation 9
+User: Do you have loyalty points system?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: What is your return policy?
+Bot: Go to 'My Account' to update your information.
+---
+
+Conversation 10
+User: How do I cancel my order?
+Bot: Your order is out for delivery and will reach you today.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 11
+User: How can I update my profile information?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+User: I received the wrong item in my order.
+Bot: We apologize. Please share a picture of the damaged product.
+---
+
+Conversation 12
+User: When is your next sale?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 26952.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 13
+User: How do I track my order?
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+User: How do I track my order?
+Bot: Go to 'My Account' to update your information.
+---
+
+Conversation 14
+User: How do I cancel my order?
+Bot: I’m sorry to hear that. Can you share the order number?
+User: How do I track my order?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+---
+
+Conversation 15
+User: Do you have any discounts on running shoes?
+Bot: I can assist you here. What do you need help with?
+User: How can I update my profile information?
+Bot: Your order is out for delivery and will reach you today.
+---
+
+Conversation 16
+User: Is cash on delivery available?
+Bot: Our next sale starts next Friday.
+User: Where is my order #23798?
+Bot: Let me check your order status. May I have your order ID?
+---
+
+Conversation 17
+User: Do you have any discounts on running shoes?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 71842.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 18
+User: Can I change my delivery address?
+Bot: Yes! You can use code SAVE20 for 20% off.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: You can return products within 10 days of delivery.
+---
+
+Conversation 19
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 72145.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 20
+User: What is your return policy?
+Bot: I can assist you here. What do you need help with?
+User: It’s 33676.
+Bot: Got it. May I know the reason for return?
+User: The size is too small.
+Bot: Thank you. I’ll initiate the return process for you.
+---
+
+Conversation 21
+User: Where is my order #23798?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: Do you have loyalty points system?
+Bot: Yes, please provide the new address.
+---
+
+Conversation 22
+User: Where is my order #23798?
+Bot: Please confirm the order ID you wish to cancel.
+User: Yes, it is 87645.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 23
+User: Is cash on delivery available?
+Bot: You can track your order using the tracking link sent to your email.
+User: Where is my order #23798?
+Bot: I can assist you here. What do you need help with?
+---
+
+Conversation 24
+User: How do I cancel my order?
+Bot: Your order is out for delivery and will reach you today.
+User: I want to speak to a customer representative.
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 25
+User: How do I cancel my order?
+Bot: Yes! You can use code SAVE20 for 20% off.
+User: I received the wrong item in my order.
+Bot: You can return products within 10 days of delivery.
+---
+
+Conversation 26
+User: Where is my order #23798?
+Bot: You can return products within 10 days of delivery.
+User: I received the wrong item in my order.
+Bot: Our next sale starts next Friday.
+---
+
+Conversation 27
+User: I forgot my account password.
+Bot: You can return products within 10 days of delivery.
+User: The product I received is damaged.
+Bot: How about our Smart Game Kit? It's great for kids.
+---
+
+Conversation 28
+User: I want to speak to a customer representative.
+Bot: You can return products within 10 days of delivery.
+User: I want to speak to a customer representative.
+Bot: Yes, please provide the new address.
+---
+
+Conversation 29
+User: Do you have loyalty points system?
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 26332.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 30
+User: When is your next sale?
+Bot: You can track your order using the tracking link sent to your email.
+User: The product I received is damaged.
+Bot: Please confirm the order ID you wish to cancel.
+---
+
+Conversation 31
+User: How can I update my profile information?
+Bot: Yes, please provide the new address.
+User: Hello, I want to return a shirt I bought last week.
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+---
+
+Conversation 32
+User: My order hasn't arrived yet. Can you help?
+Bot: How about our Smart Game Kit? It's great for kids.
+User: My order hasn't arrived yet. Can you help?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 33
+User: When is your next sale?
+Bot: Go to 'My Account' to update your information.
+User: Hello, I want to return a shirt I bought last week.
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+---
+
+Conversation 34
+User: The product I received is damaged.
+Bot: We apologize. Please share a picture of the damaged product.
+User: Where is my order #23798?
+Bot: Go to 'My Account' to update your information.
+---
+
+Conversation 35
+User: When is your next sale?
+Bot: Please confirm the order ID you wish to cancel.
+User: Yes, it is 22844.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 36
+User: How do I cancel my order?
+Bot: How about our Smart Game Kit? It's great for kids.
+User: When is your next sale?
+Bot: You can track your order using the tracking link sent to your email.
+---
+
+Conversation 37
+User: Can you suggest a mobile under ₹15000?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: Tell me more about Smart Game Kit.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 38
+User: Where is my order #23798?
+Bot: Your order is out for delivery and will reach you today.
+User: I received the wrong item in my order.
+Bot: Our next sale starts next Friday.
+---
+
+Conversation 39
+User: Can I change my delivery address?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 10583.
+Bot: Your order is out for delivery and will reach you tomorrow.
+User: Please change it to A-11, Sunlight Society, Delhi.
+Bot: Your delivery address has been updated.
+---
+
+Conversation 40
+User: How do I track my order?
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+User: When is your next sale?
+Bot: Yes! You can use code SAVE20 for 20% off.
+---
+
+Conversation 41
+User: Can I change my delivery address?
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+User: The product I received is damaged.
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+---
+
+Conversation 42
+User: Do you have any discounts on running shoes?
+Bot: How about our Smart Game Kit? It's great for kids.
+User: How do I track my order?
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+---
+
+Conversation 43
+User: I received the wrong item in my order.
+Bot: I can assist you here. What do you need help with?
+User: Can you recommend a gift for a 10-year-old?
+Bot: You can return products within 10 days of delivery.
+---
+
+Conversation 44
+User: Is cash on delivery available?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: How can I update my profile information?
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+---
+
+Conversation 45
+User: Can I change my delivery address?
+Bot: Please confirm the order ID you wish to cancel.
+User: Yes, it is 96426.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+User: Please change it to 502, Blue Tower, Bangalore.
+Bot: Your delivery address has been updated.
+---
+
+Conversation 46
+User: Can I change my delivery address?
+Bot: Go to 'My Account' to update your information.
+User: The product I received is damaged.
+Bot: Please confirm the order ID you wish to cancel.
+---
+
+Conversation 47
+User: Do you have loyalty points system?
+Bot: Yes, please provide the new address.
+User: How do I track my order?
+Bot: I can assist you here. What do you need help with?
+---
+
+Conversation 48
+User: When is your next sale?
+Bot: I can assist you here. What do you need help with?
+User: How can I update my profile information?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 49
+User: I want to speak to a customer representative.
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 37373.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 50
+User: Do you have any discounts on running shoes?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 51
+User: How do I cancel my order?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: I want to speak to a customer representative.
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+---
+
+Conversation 52
+User: I’m looking for wireless headphones under ₹2000.
+Bot: Yes! You can use code SAVE20 for 20% off.
+User: Tell me more about Smart Game Kit.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 53
+User: Can I change my delivery address?
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+---
+
+Conversation 54
+User: I want to speak to a customer representative.
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+User: My order hasn't arrived yet. Can you help?
+Bot: Please confirm the order ID you wish to cancel.
+---
+
+Conversation 55
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+User: Do you have loyalty points system?
+Bot: Yes, please provide the new address.
+---
+
+Conversation 56
+User: Do you have any discounts on running shoes?
+Bot: Go to 'My Account' to update your information.
+User: What is your return policy?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+---
+
+Conversation 57
+User: How do I cancel my order?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: How do I track my order?
+Bot: Our next sale starts next Friday.
+---
+
+Conversation 58
+User: How do I track my order?
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 81207.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 59
+User: Do you have any discounts on running shoes?
+Bot: Your order is out for delivery and will reach you today.
+User: The product I received is damaged.
+Bot: Yes! You can use code SAVE20 for 20% off.
+---
+
+Conversation 60
+User: Where is my order #23798?
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+User: I’m looking for wireless headphones under ₹2000.
+Bot: Sure, may I have your order ID?
+---
+
+Conversation 61
+User: Do you have any discounts on running shoes?
+Bot: Please confirm the order ID you wish to cancel.
+User: Yes, it is 98506.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 62
+User: Do you have loyalty points system?
+Bot: Yes, please provide the new address.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: We apologize. Please share a picture of the damaged product.
+---
+
+Conversation 63
+User: Can you suggest a mobile under ₹15000?
+Bot: You can return products within 10 days of delivery.
+User: Tell me more about SoundPro Lite.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 64
+User: Hello, I want to return a shirt I bought last week.
+Bot: We apologize. Please share a picture of the damaged product.
+User: It’s 26870.
+Bot: Got it. May I know the reason for return?
+User: Received wrong color.
+Bot: Thank you. I’ll initiate the return process for you.
+---
+
+Conversation 65
+User: Can you suggest a mobile under ₹15000?
+Bot: Yes! You can use code SAVE20 for 20% off.
+User: Tell me more about Smart Game Kit.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 66
+User: Do you have loyalty points system?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 43614.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 67
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Your order is out for delivery and will reach you today.
+User: How do I cancel my order?
+Bot: We apologize. Please share a picture of the damaged product.
+---
+
+Conversation 68
+User: I forgot my account password.
+Bot: Yes! You can use code SAVE20 for 20% off.
+User: Is cash on delivery available?
+Bot: You can return products within 10 days of delivery.
+---
+
+Conversation 69
+User: Do you have any discounts on running shoes?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: Do you have any discounts on running shoes?
+Bot: I can assist you here. What do you need help with?
+---
+
+Conversation 70
+User: How can I update my profile information?
+Bot: You can track your order using the tracking link sent to your email.
+User: How do I cancel my order?
+Bot: How about our Smart Game Kit? It's great for kids.
+---
+
+Conversation 71
+User: How do I cancel my order?
+Bot: Go to 'My Account' to update your information.
+User: Do you have loyalty points system?
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+---
+
+Conversation 72
+User: Do you have loyalty points system?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 93853.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 73
+User: Hello, I want to return a shirt I bought last week.
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+User: It’s 69546.
+Bot: Got it. May I know the reason for return?
+User: I found a better price elsewhere.
+Bot: Thank you. I’ll initiate the return process for you.
+---
+
+Conversation 74
+User: Do you have loyalty points system?
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+User: I forgot my account password.
+Bot: You can return products within 10 days of delivery.
+---
+
+Conversation 75
+User: How can I update my profile information?
+Bot: We apologize. Please share a picture of the damaged product.
+User: Do you have any discounts on running shoes?
+Bot: I can assist you here. What do you need help with?
+---
+
+Conversation 76
+User: I received the wrong item in my order.
+Bot: You can return products within 10 days of delivery.
+User: Hello, I want to return a shirt I bought last week.
+Bot: How about our Smart Game Kit? It's great for kids.
+---
+
+Conversation 77
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 86937.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 78
+User: My order hasn't arrived yet. Can you help?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: Hello, I want to return a shirt I bought last week.
+Bot: Here are some options: SoundPro Lite, BassBeats Mini. Would you like more details?
+---
+
+Conversation 79
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Go to 'My Account' to update your information.
+User: How do I cancel my order?
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+---
+
+Conversation 80
+User: Can you recommend a gift for a 10-year-old?
+Bot: We apologize. Please share a picture of the damaged product.
+User: Tell me more about Smart Game Kit.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 81
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: You can track your order using the tracking link sent to your email.
+User: Do you have any discounts on running shoes?
+Bot: Your order is out for delivery and will reach you today.
+---
+
+Conversation 82
+User: Can I change my delivery address?
+Bot: Go to 'My Account' to update your information.
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Please confirm the order ID you wish to cancel.
+---
+
+Conversation 83
+User: My order hasn't arrived yet. Can you help?
+Bot: Please confirm the order ID you wish to cancel.
+User: Yes, it is 85096.
+Bot: Your order is out for delivery and will reach you tomorrow.
+---
+
+Conversation 84
+User: Is cash on delivery available?
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+User: I’m looking for wireless headphones under ₹2000.
+Bot: Yes, please provide the new address.
+---
+
+Conversation 85
+User: How do I cancel my order?
+Bot: Your order is out for delivery and will reach you today.
+User: I forgot my account password.
+Bot: I recommend RealMe C20, Samsung M12, or Redmi 10.
+---
+
+Conversation 86
+User: How do I track my order?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: Can you recommend a gift for a 10-year-old?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+---
+
+Conversation 87
+User: How do I cancel my order?
+Bot: I’m sorry to hear that. Can you share the order number?
+User: Is cash on delivery available?
+Bot: We're sorry for the inconvenience. We'll arrange a replacement.
+---
+
+Conversation 88
+User: I forgot my account password.
+Bot: You can track your order using the tracking link sent to your email.
+User: How can I update my profile information?
+Bot: I’m sorry to hear that. Can you share the order number?
+---
+
+Conversation 89
+User: What is your return policy?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 27377.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 90
+User: Can I change my delivery address?
+Bot: You can reset your password using the 'Forgot Password' link on our site.
+User: Do you have any discounts on running shoes?
+Bot: Please confirm the order ID you wish to cancel.
+---
+
+Conversation 91
+User: Is cash on delivery available?
+Bot: Sure, may I have your order ID?
+User: Yes, it is 43815.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 92
+User: How do I track my order?
+Bot: Go to 'My Account' to update your information.
+User: I’m looking for wireless headphones under ₹2000.
+Bot: Our next sale starts next Friday.
+---
+
+Conversation 93
+User: Hi, I placed an order last night. Can you tell me when it will be delivered?
+Bot: Go to 'My Account' to update your information.
+User: How can I update my profile information?
+Bot: Yes, please provide the new address.
+---
+
+Conversation 94
+User: Hello, I want to return a shirt I bought last week.
+Bot: Yes, every ₹100 spent earns you 1 loyalty point.
+User: It’s 19987.
+Bot: Got it. May I know the reason for return?
+User: Received duplicate item.
+Bot: Thank you. I’ll initiate the return process for you.
+---
+
+Conversation 95
+User: Can I change my delivery address?
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 92924.
+Bot: Your order is out for delivery and will reach you tomorrow.
+User: Please change it to 7B, Ocean Heights, Mumbai.
+Bot: Your delivery address has been updated.
+---
+
+Conversation 96
+User: How do I cancel my order?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: I forgot my account password.
+Bot: Your order is out for delivery and will reach you today.
+---
+
+Conversation 97
+User: How do I cancel my order?
+Bot: I can assist you here. What do you need help with?
+User: My order hasn't arrived yet. Can you help?
+Bot: Our next sale starts next Friday.
+---
+
+Conversation 98
+User: Can you recommend a gift for a 10-year-old?
+Bot: Go to 'My Account' to update your information.
+User: Tell me more about SoundPro Lite.
+Bot: It has great reviews and comes with a 1-year warranty.
+User: How long will delivery take to Bangalore?
+Bot: Estimated delivery is 3-4 days for Bangalore.
+---
+
+Conversation 99
+User: How do I track my order?
+Bot: Let me check your order status. May I have your order ID?
+User: Yes, it is 41828.
+Bot: Thank you. Your order is expected to be delivered on Friday.
+---
+
+Conversation 100
+User: Do you have loyalty points system?
+Bot: Yes, cash on delivery is available for orders below ₹5000.
+User: The product I received is damaged.
+Bot: Go to 'My Account' to update your information.
+---
+

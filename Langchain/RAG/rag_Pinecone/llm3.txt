@@ -1,0 +1,1 @@
+RAG combines a retriever and a generator so answers are grounded in your data.

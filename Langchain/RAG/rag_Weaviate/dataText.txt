@@ -1,0 +1,6 @@
+"Weaviate is an AI-native vector database that stores both objects and their vectors, "
+        "making semantic search and Retrieval-Augmented Generation (RAG) straightforward.\n\n"
+        "LangChain provides abstractions to load, split, embed, store, and retrieve documents, "
+        "and to compose prompt chains to LLMs for grounded, contextual answers.\n\n"
+        "RAG retrieves the most relevant chunks from a knowledge base and passes them to an LLM, "
+        "improving factuality and enabling up-to-date, domain-specific responses."

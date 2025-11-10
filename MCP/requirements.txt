@@ -1,0 +1,15 @@
+fastapi>=0.115.12
+fastmcp>=2.7.0
+ipykernel>=6.29.5
+langchain>=0.3.25
+langchain-core>=0.3.60
+langchain-mcp-adapters>=0.1.1
+langchain-openai>=0.3.17
+langgraph>=0.4.5
+python-jose>=3.4.0
+ruff>=0.11.10
+uvicorn>=0.34.2
+pandas
+langchain_community
+faiss-cpu==1.10.0
+numpy==1.26.4

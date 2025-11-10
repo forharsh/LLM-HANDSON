@@ -1,0 +1,1 @@
+Pinecone is a fully managed vector database for high-performance semantic search.

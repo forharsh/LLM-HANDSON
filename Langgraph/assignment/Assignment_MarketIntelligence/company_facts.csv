@@ -1,0 +1,84 @@
+company,hq_location,industry,revenue_last_year
+Apple,Cupertino CA,Consumer Electronics,383B
+Microsoft,Redmond WA,Software & Cloud,211B
+Amazon,Seattle WA,E-Commerce & Cloud,574B
+Tesla,Austin TX,Automotive & Energy,96B
+Google,Mountain View CA,Internet & AI,307B
+Meta,Menlo Park CA,Social Media & AI,135B
+Nvidia,Santa Clara CA,Semiconductors & AI,60B
+IBM,Armonk NY,IT Services & AI,62B
+Netflix,Los Gatos CA,Streaming Media,34B
+Samsung,Seoul,Consumer Electronics,197B
+Intel,Santa Clara CA,Semiconductors,54B
+Oracle,Austin TX,Enterprise Software,51B
+Salesforce,San Francisco CA,Cloud Software,34B
+Walmart,Bentonville AR,Retail,611B
+Johnson & Johnson,New Brunswick NJ,Healthcare,94B
+Visa,San Francisco CA,Financial Services,32B
+ExxonMobil,Irving TX,Oil & Gas,344B
+Chevron,San Ramon CA,Oil & Gas,246B
+Berkshire Hathaway,Omaha NE,Conglomerate,364B
+Procter & Gamble,Cincinnati OH,Consumer Goods,83B
+Pfizer,New York NY,Pharmaceuticals,59B
+Coca-Cola,Atlanta GA,Beverages,46B
+PepsiCo,Purchase NY,Beverages & Food,92B
+JPMorgan Chase,New York NY,Banking,156B
+Bank of America,Charlotte NC,Banking,119B
+Walt Disney,Burbank CA,Media & Entertainment,89B
+Costco,Issaquah WA,Retail,242B
+Cisco,San Jose CA,Networking,57B
+Accenture,Dublin,Consulting,64B
+McDonald's,Chicago IL,Restaurants,25B
+Starbucks,Seattle WA,Coffeehouse,36B
+UnitedHealth,Minneapolis MN,Healthcare,372B
+Home Depot,Atlanta GA,Retail,157B
+Merck,Kenilworth NJ,Pharmaceuticals,60B
+Comcast,Philadelphia PA,Telecom & Media,121B
+AbbVie,North Chicago IL,Pharmaceuticals,58B
+Abbott,Abbott Park IL,Medical Devices,43B
+Verizon,New York NY,Telecom,136B
+AT&T,Dallas TX,Telecom,121B
+Citigroup,New York NY,Banking,101B
+Goldman Sachs,New York NY,Financial Services,46B
+Morgan Stanley,New York NY,Financial Services,54B
+Ford,Dearborn MI,Automotive,177B
+General Motors,Detroit MI,Automotive,156B
+Dell,Round Rock TX,Computers,102B
+Hewlett Packard,Spring TX,Computers,63B
+American Express,New York NY,Financial Services,55B
+Honeywell,Charlotte NC,Conglomerate,36B
+Caterpillar,Irving TX,Heavy Equipment,67B
+Delta Air Lines,Atlanta GA,Airlines,58B
+Southwest Airlines,Dallas TX,Airlines,26B
+Boeing,Arlington VA,Aerospace,77B
+Lockheed Martin,Bethesda MD,Aerospace & Defense,66B
+Raytheon,Arlington VA,Aerospace & Defense,68B
+3M,St. Paul MN,Industrial,33B
+Mondelez,Chicago IL,Food,36B
+General Electric,Boston MA,Conglomerate,64B
+Tyson Foods,Springdale AR,Food,53B
+CVS Health,Woonsocket RI,Healthcare,322B
+Walgreens,Deerfield IL,Healthcare,139B
+Target,Minneapolis MN,Retail,109B
+Lowe's,Mooresville NC,Retail,97B
+AIG,New York NY,Insurance,57B
+MetLife,New York NY,Insurance,66B
+Prudential,Newark NJ,Insurance,54B
+Travelers,Hartford CT,Insurance,41B
+Kroger,Cincinnati OH,Retail,148B
+Marriott,Bethesda MD,Hospitality,23B
+Hilton,McLean VA,Hospitality,10B
+United Airlines,Chicago IL,Airlines,45B
+American Airlines,Fort Worth TX,Airlines,52B
+Delta,Atlanta GA,Airlines,58B
+Southwest,Dallas TX,Airlines,26B
+FedEx,Memphis TN,Logistics,91B
+UPS,Atlanta GA,Logistics,92B
+Duke Energy,Charlotte NC,Utilities,29B
+NextEra Energy,Juno Beach FL,Utilities,28B
+Dominion Energy,Richmond VA,Utilities,18B
+ConocoPhillips,Houston TX,Oil & Gas,56B
+Phillips 66,Houston TX,Oil & Gas,151B
+Valero,San Antonio TX,Oil & Gas,151B
+Enterprise Products,Houston TX,Oil & Gas,50B
+Kinder Morgan,Houston TX,Oil & Gas,41B

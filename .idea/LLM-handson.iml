@@ -4,8 +4,15 @@
     <content url="file://$MODULE_DIR$">
       <excludeFolder url="file://$MODULE_DIR$/.venv" />
       <excludeFolder url="file://$MODULE_DIR$/myenv" />
+      <excludeFolder url="file://$MODULE_DIR$/capstoneenv" />
+      <excludeFolder url="file://$MODULE_DIR$/capstoneenv/Lib/site-packages/google/_upb" />
+      <excludeFolder url="file://$MODULE_DIR$/capstoneenv/Lib/site-packages/jedi/third_party/typeshed/stdlib/3/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/capstoneenv/Lib/site-packages/langsmith/env" />
+      <excludeFolder url="file://$MODULE_DIR$/capstoneenv/Lib/site-packages/mypy/typeshed/stdlib/venv" />
+      <excludeFolder url="file://$MODULE_DIR$/langgraphenv" />
+      <excludeFolder url="file://$MODULE_DIR$/mcpenv" />
     </content>
-    <orderEntry type="jdk" jdkName="Python 3.11 (LLM-handson)" jdkType="Python SDK" />
+    <orderEntry type="jdk" jdkName="Python 3.11 virtualenv at C:\Users\harshvardhan04\OneDrive - Nagarro\Documents\AI trainings\LLM-handson\capstoneenv" jdkType="Python SDK" />
     <orderEntry type="sourceFolder" forTests="false" />
   </component>
   <component name="PyDocumentationSettings">

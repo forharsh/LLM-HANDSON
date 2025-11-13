@@ -1,11 +1,5 @@
-# Python virtual environments
-venv/
-env/
-ENV/
-langgraphenv/
-mcpenv/
-.venv/
-.pyenv/
-__pycache__/
-*.py[cod]
-*.pyo
+/.venv/
+/.vscode/
+/capstoneenv/
+/langgraphenv/
+/mcpenv/
